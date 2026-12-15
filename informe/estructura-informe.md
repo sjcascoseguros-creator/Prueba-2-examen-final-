@@ -9,3 +9,5 @@ Informe de **1 a 2 páginas** con estas secciones:
 
 ## Entrega
 Subí a esta carpeta **únicamente** el archivo `informe.docx`.
+
+[sintesis_riesgos_chipa.docx](https://github.com/user-attachments/files/36353779/sintesis_riesgos_chipa.docx)
