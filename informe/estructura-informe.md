@@ -8,6 +8,6 @@ Informe de **1 a 2 páginas** con estas secciones:
 4. **Recomendación final**
 
 ## Entrega
-Subí a esta carpeta **únicamente** el archivo `informe.docx`.
+Subí a esta carpeta **únicamente** el archivo [(informe.docx`.https://notebooklm.link.google/lvRN7pcAdhb0)]
 
 [sintesis_riesgos_chipa.docx](https://github.com/user-attachments/files/36353779/sintesis_riesgos_chipa.docx)
